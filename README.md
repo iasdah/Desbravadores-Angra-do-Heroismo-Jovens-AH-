@@ -1,5 +1,6 @@
 # 🏕️ Clube de Desbravadores de Angra do Heroísmo
 
+
 Plataforma *mobile-first* de gamificação e gestão do **Clube de Desbravadores de Angra do Heroísmo** (UPASD Portugal). Os membros ganham **XP** e **Gold** por participarem nas atividades; a liderança gere membros, famílias, eventos, presenças, loja e comunicados, tem ferramentas para o projetor do clube e uma coleção de **10 jogos** feitos de raiz.
 
 **Aventura • Amizade • Fé**
